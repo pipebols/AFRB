@@ -65,7 +65,7 @@ footer {
 }
 
 form {
-    background-color: #ffffff;
+    background-color: #ff3434;
     width: 350px;
     margin: 30px auto;
     padding: 20px;
@@ -81,8 +81,8 @@ input, select, textarea {
 }
 
 button {
-    background-color: #7a0000;
-    color: #ffffff;
+    background-color: #ffffff;
+    color: #000000;
     padding: 10px;
     border: none;
     width: 95%;

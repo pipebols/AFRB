@@ -23,5 +23,8 @@ urlpatterns = [
     path('', views.Inicio, name= 'inicio'),
     path('inicio', views.Inicio, name= 'inicio'),
     path('registro', views.Registro, name= 'registro'),
+    path('formulario2', views.Form2, name= 'formulario2'),
+    path('formulario3', views.Form3, name= 'formulario3'),
+
 
 ]

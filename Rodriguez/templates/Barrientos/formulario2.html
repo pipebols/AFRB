@@ -1,0 +1,91 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRO 2</title>
+
+    <link rel="stylesheet" href="{% static 'Barrientos/estilos.css' %}">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <h1>REGISTRA TUS DATOS</h1>
+
+        <!-- MENÚ DE NAVEGACIÓN -->
+        <nav>
+            <ul>
+                <li><a href="inicio">INICIO</a></li>
+                <li><a href="registro">REGISTRO</a></li>
+                <li><a href="formulario2">FORMULARIO 2</a></li>
+                <li><a href="formulario3">FORMULARIO 3</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<form method="POST">
+    <br>
+    <label>Nombre:</label>
+    <input type="text" name="nombre" placeholder="Escribe tu nombre..." required>
+    <br>
+    <label>Correo:</label>
+    <input type="email" name="correo" placeholder="Escribe tu Correo..." required>
+    <br>
+    <label>Videojuego Favorito:</label>
+    <input type="text" name="juego" placeholder="Escribe tu videojuego favorito..." required>
+    <br>
+    <label>¿Que tanto te gusto tu juego favorito?:</label>
+    <br>
+    1<input type="radio" name="calificación" value="1">
+    <br>
+    2<input type="radio" name="calificación" value="2">
+    <br>
+    3<input type="radio" name="calificación" value="3">
+    <br>
+    4<input type="radio" name="calificación" value="4">
+    <br>
+    5<input type="radio" name="calificación" value="5">
+    <br>
+    6<input type="radio" name="calificación" value="6">
+    <br>
+    7<input type="radio" name="calificación" value="7">
+    <br>
+    8<input type="radio" name="calificación" value="8">
+    <br>
+    9<input type="radio" name="calificación" value="9">
+    <br>
+    10<input type="radio" name="calificación" value="10">
+    <br>
+    <label>Edad:</label>
+    <input type="number" name="edad" min="12" max="28" placeholder="Escribe tu edad..." required>
+    <br>
+    <label>Fecha de nacimiento:</label>
+    <input type="date" name="Fecha" placeholder="Escribe tu fecha de nacimiento..." required>
+    <br>
+    <label>Tipo de jugador</label>
+    <br>
+    Tryhard<input type="checkbox" name="jugador" value="Tryhard">
+    <br>
+    Coleccionista<input type="checkbox" name="jugador" value="Coleccionista">
+    <br>
+    Solo juego la historia<input type="checkbox" name="jugador" value="Solo Juego la historia">
+    <br>
+    Juego por diversion<input type="checkbox" name="jugador" value="Juego por diversion">
+    <br>
+    <label>Historia</label>
+    <textarea name="historia" rows="67" cols="100">Escribe resumidamente la historia de tu juego favorito</textarea>
+
+</form>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>SIX SEVEN
+            <br>PIPE
+        </p>
+    </footer>
+
+</body>
+</html>
